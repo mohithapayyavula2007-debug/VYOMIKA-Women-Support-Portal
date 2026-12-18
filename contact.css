@@ -1,0 +1,63 @@
+
+.contact-page {
+  min-height: 100vh;
+  background: #fff5f8;
+  color: #444;
+}
+
+.contact-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+}
+
+.contact-navbar h2 {
+  color: #b83270;
+}
+
+.contact-navbar a {
+  color: #b83270;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #f8d7e5;
+}
+
+.contact-hero h1 {
+  color: #a32963;
+  font-size: 38px;
+}
+
+.contact-content {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.contact-card {
+  background: white;
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #ead5df;
+  line-height: 2;
+}
+
+.contact-card h2 {
+  color: #b83270;
+  margin-bottom: 20px;
+}
+
+.contact-footer {
+  text-align: center;
+  background: #b83270;
+  color: white;
+  padding: 20px;
+}
