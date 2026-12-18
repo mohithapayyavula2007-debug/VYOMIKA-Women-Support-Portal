@@ -1,0 +1,79 @@
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff1f6;
+  padding: 20px;
+}
+
+.admin-login-box {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.admin-login-box h1 {
+  color: #b83270;
+  margin-bottom: 10px;
+}
+
+.admin-login-box p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.admin-login-box form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 12px;
+}
+
+.admin-login-box label {
+  font-weight: 600;
+  color: #444;
+}
+
+.admin-login-box input {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.admin-login-box input:focus {
+  outline: 2px solid #b83270;
+}
+
+.admin-login-box button {
+  padding: 13px;
+  background: #b83270;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.admin-login-box button:hover {
+  background: #92245a;
+}
+
+.admin-login-box a {
+  display: inline-block;
+  margin-top: 25px;
+  color: #b83270;
+  text-decoration: none;
+}
+
+.admin-login-box a:hover {
+  text-decoration: underline;
+}
