@@ -18,8 +18,10 @@ function AdminLogin() {
     try {
       setLoading(true);
 
+      const API_URL = import.meta.env.VITE_API_URL;
+
       const response = await fetch(
-        "http://localhost:5000/api/auth/login",
+        `${API_URL}/api/auth/login`,
         {
           method: "POST",
           headers: {
@@ -35,14 +37,13 @@ function AdminLogin() {
         throw new Error(data.message || "Login failed");
       }
 
-      // Save login token
       localStorage.setItem("token", data.token);
 
       alert("Login successful!");
       navigate("/admin/dashboard");
 
     } catch (err) {
-      setError(err.message);
+      setError(err.message || "Something went wrong");
     } finally {
       setLoading(false);
     }
@@ -73,7 +74,9 @@ function AdminLogin() {
             required
           />
 
-          {error && <p style={{ color: "red" }}>{error}</p>}
+          {error && (
+            <p style={{ color: "red" }}>{error}</p>
+          )}
 
           <button type="submit" disabled={loading}>
             {loading ? "Logging in..." : "Login"}
