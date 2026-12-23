@@ -1,13 +1,13 @@
 
 import { Link } from "react-router-dom";
-import "./Contact.css";
+import "./contact.css";
 
 function Contact() {
   return (
     <div className="contact-page">
 
       <nav className="contact-navbar">
-        <h2>🌸 Women Support Portal</h2>
+        <h2>VYOMIKA</h2>
         <Link to="/">Home</Link>
       </nav>
 
@@ -24,16 +24,13 @@ function Contact() {
           <div className="developer">
             <h3>Payyavula Mohitha</h3>
             <p>Project Developer</p>
-
             <p>
-              📞 Phone:
-              <a href="tel:7893997046"> 7893997046</a>
+              📞 Phone: <a href="tel:7893997046">7893997046</a>
             </p>
-
             <p>
-              📧 Email:
+              📧 Email:{" "}
               <a href="mailto:mohithapayyavula2007@gmail.com">
-                {" "}mohithapayyavula2007@gmail.com
+                mohithapayyavula2007@gmail.com
               </a>
             </p>
           </div>
@@ -41,23 +38,20 @@ function Contact() {
           <div className="developer">
             <h3>Nallavadla Venkata Meghana</h3>
             <p>Project Developer</p>
-
             <p>
-              📞 Phone:
-              <a href="tel:9989686164"> 9989686164</a>
+              📞 Phone: <a href="tel:9989686164">9989686164</a>
             </p>
-
             <p>
-              📧 Email:
+              📧 Email:{" "}
               <a href="mailto:nmeghanreddy92@gmail.com">
-                {" "}nmeghanreddy92@gmail.com
+                nmeghanreddy92@gmail.com
               </a>
             </p>
           </div>
 
           <h3>Project Information</h3>
           <p>
-            <strong>Project:</strong> Women Support and Awareness Portal
+            <strong>Project:</strong> VYOMIKA Women Support Portal
           </p>
           <p>
             <strong>Purpose:</strong> Empower • Educate • Support
@@ -67,7 +61,7 @@ function Contact() {
       </section>
 
       <footer className="contact-footer">
-        <p>© 2026 Women Support and Awareness Portal</p>
+        <p>© 2026 VYOMIKA Women Support Portal</p>
         <p>Empower • Educate • Support</p>
       </footer>
 
