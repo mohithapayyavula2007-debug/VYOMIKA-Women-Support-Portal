@@ -1,4 +1,4 @@
-
+﻿
 import { useParams, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 
@@ -13,7 +13,7 @@ function ResourceDetails() {
     const fetchResource = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/resources/${title}`
+          `https://vyomika-women-support-portal-2.onrender.com/api/resources/${title}`
         );
 
         if (!response.ok) {
@@ -56,14 +56,15 @@ function ResourceDetails() {
 
       {resource.website && (
         <a href={resource.website} target="_blank" rel="noreferrer">
-          Visit Official Website →
+          Visit Official Website â†’
         </a>
       )}
 
       <br /><br />
-      <Link to="/resources">← Back to Resources</Link>
+      <Link to="/resources">â† Back to Resources</Link>
     </div>
   );
 }
 
 export default ResourceDetails;
+

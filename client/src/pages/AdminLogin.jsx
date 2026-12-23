@@ -1,4 +1,4 @@
-
+﻿
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./AdminLogin.css";
@@ -19,7 +19,7 @@ function AdminLogin() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/auth/login",
+        "https://vyomika-women-support-portal-2.onrender.com/api/auth/login",
         {
           method: "POST",
           headers: {
@@ -80,10 +80,11 @@ function AdminLogin() {
           </button>
         </form>
 
-        <Link to="/">← Back to Home</Link>
+        <Link to="/">â† Back to Home</Link>
       </div>
     </div>
   );
 }
 
 export default AdminLogin;
+

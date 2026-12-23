@@ -1,4 +1,4 @@
-
+﻿
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 
@@ -18,7 +18,7 @@ function EditResource() {
     const fetchResource = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/resources/${id}`
+          `https://vyomika-women-support-portal-2.onrender.com/api/resources/${id}`
         );
 
         if (!response.ok) {
@@ -55,7 +55,7 @@ function EditResource() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/resources/${id}`,
+        `https://vyomika-women-support-portal-2.onrender.com/api/resources/${id}`,
         {
           method: "PUT",
           headers: {
@@ -123,3 +123,4 @@ function EditResource() {
 }
 
 export default EditResource;
+

@@ -1,4 +1,4 @@
-
+﻿
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./Resources.css";
@@ -21,7 +21,7 @@ function Resources() {
     const fetchResources = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/resources"
+          "https://vyomika-women-support-portal-2.onrender.com/api/resources"
         );
 
         if (!response.ok) {
@@ -106,7 +106,7 @@ function Resources() {
               )}
 
               <Link to={`/resource/${resource._id}`}>
-                View Details →
+                View Details â†’
               </Link>
             </div>
           ))}
@@ -121,3 +121,4 @@ function Resources() {
 }
 
 export default Resources;
+

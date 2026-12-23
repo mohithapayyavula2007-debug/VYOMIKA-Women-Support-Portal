@@ -1,4 +1,4 @@
-
+﻿
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
@@ -28,7 +28,7 @@ function AddResource() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/resources",
+        "https://vyomika-women-support-portal-2.onrender.com/api/resources",
         {
           method: "POST",
           headers: {
@@ -133,3 +133,4 @@ function AddResource() {
 }
 
 export default AddResource;
+

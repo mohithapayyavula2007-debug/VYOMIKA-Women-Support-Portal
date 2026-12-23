@@ -1,4 +1,4 @@
-
+﻿
 
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
@@ -12,7 +12,7 @@ function AdminDashboard() {
   const fetchResources = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/resources"
+        "https://vyomika-women-support-portal-2.onrender.com/api/resources"
       );
       const data = await response.json();
       setResources(data);
@@ -38,7 +38,7 @@ function AdminDashboard() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/resources/${id}`,
+        `https://vyomika-women-support-portal-2.onrender.com/api/resources/${id}`,
         {
           method: "DELETE",
           headers: {
@@ -72,7 +72,7 @@ function AdminDashboard() {
         <button onClick={handleLogout}>Logout</button>
       </header>
 
-      <h2>Welcome, Admin! 🌸</h2>
+      <h2>Welcome, Admin! ðŸŒ¸</h2>
       <p>Manage Women Support and Awareness Portal resources.</p>
 
       <div className="dashboard-cards">
@@ -131,3 +131,4 @@ function AdminDashboard() {
 }
 
 export default AdminDashboard;
+
